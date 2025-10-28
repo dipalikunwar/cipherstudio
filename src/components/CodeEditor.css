@@ -1,0 +1,7 @@
+.code-editor{
+  width: 82%;
+  padding: 12px;
+  box-sizing: border-box;
+  height: calc(100vh - 56px);
+  overflow:auto;
+}
